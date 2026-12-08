@@ -1,0 +1,36 @@
+{
+  "snapshot_id": "20261208T094615918401",
+  "source": "PostgreSQL",
+  "extracted_at": "2026-12-08T09:46:15.918401+09:00",
+  "start_inclusive": "2015-01-01",
+  "end_exclusive": "2015-02-01",
+  "files": {
+    "machines": {
+      "rows": 100,
+      "columns": [
+        "machine_id",
+        "model",
+        "age"
+      ]
+    },
+    "failures": {
+      "rows": 94,
+      "columns": [
+        "datetime",
+        "machineid",
+        "failure"
+      ]
+    },
+    "telemetry": {
+      "rows": 73800,
+      "columns": [
+        "machine_id",
+        "datetime",
+        "volt",
+        "rotate",
+        "pressure",
+        "vibration"
+      ]
+    }
+  }
+}

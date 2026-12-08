@@ -1,0 +1,27 @@
+[project]
+name = "auto-pre-pro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yeonjun9612", email = "yeonjun9612@gmail.com" }
+]
+requires-python = ">=3.13.8"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "psycopg[binary]>=3.3.9",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.10",
+    "statsmodels>=0.15.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+auto-pre-pro = "auto_pre_pro:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
